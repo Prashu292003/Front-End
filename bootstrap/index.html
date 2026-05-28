@@ -1,0 +1,233 @@
+<html>
+  <head>
+    <title>Bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <style>
+    .image-view {
+      height: 600px;
+      width: 200px;
+    }
+
+    .input-text {
+      width: 700px;
+    }
+
+    .main {
+      margin-top: 200px;
+      display: flex;
+      flex-direction: row;
+
+      text-decoration: underline;
+    }
+    .sub1 {
+      margin-left: 50px;
+      margin-right: 50px;
+      margin-bottom: 100px;
+      text-align: center;
+      padding: 50px;
+      background-color: aliceblue;
+    }
+
+    .sub2 {
+      margin-left: 50px;
+      margin-right: 50px;
+      margin-bottom: 100px;
+      text-align: center;
+      padding: 50px;
+      background-color: aliceblue;
+    }
+    .sub3 {
+      margin-left: 50px;
+      margin-right: 50px;
+      margin-bottom: 100px;
+      text-align: center;
+      padding: 50px;
+      background-color: aliceblue;
+    }
+
+    .sub1:hover {
+      border: 5px solid red;
+    }
+    .sub2:hover {
+      border: 5px solid red;
+    }
+    .sub3:hover {
+      border: 5px solid red;
+    }
+
+    .nav-item {
+      margin-left: 70px;
+    }
+  </style>
+  <body>
+    <!-- Button start-->
+    <button type="button" class="btn btn-primary">Primary</button>
+    <button type="button" class="btn btn-secondary">Secondary</button>
+    <button type="button" class="btn btn-success">Success</button>
+    <button type="button" class="btn btn-danger">Danger</button>
+    <button type="button" class="btn btn-warning">Warning</button>
+    <button type="button" class="btn btn-info">Info</button>
+    <button type="button" class="btn btn-light">Light</button>
+    <button type="button" class="btn btn-dark">Dark</button>
+
+    <button type="button" class="btn btn-link">Link</button>
+
+    <!-- Button end-->
+
+    <!-- NavBar start -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2 input-text"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- NavBar End-->
+
+    <!-- Carousal start-->
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../web1.jpg" class="d-block w-100 image-view" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="../web2.jpg" class="d-block w-100 image-view" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="../web3.jpg" class="d-block w-100 image-view" alt="..." />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- Carousal end-->
+
+    <div class="main">
+      <div class="sub1">
+        <img src="../virat.jpg" alt="virat" height="400px" width="300px" />
+        <br /><br />
+        <h1>Virat</h1>
+      </div>
+
+      <div class="sub2">
+        <img src="../hardik.jpg" alt="hardik" height="400px" width="300px" />
+        <br /><br />
+        <h1>Hardik</h1>
+      </div>
+
+      <div class="sub1">
+        <img src="../mahi.jpg" alt="mahi" height="400px" width="300px" />
+        <br />
+        <br />
+        <h1>Mahi</h1>
+      </div>
+    </div>
+    <!-- Bootstrap Script Tag-->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>All HTML Tags Demo</title>
+    <style>
+      body {
+        font-family: Arial;
+        margin: 20px;
+        background: #f4f4f4;
+      }
+      section {
+        background: white;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+      }
+      h1,
+      h2 {
+        color: #333;
+      }
+      nav a {
+        margin-right: 10px;
+        text-decoration: none;
+        color: blue;
+      }
+      img {
+        width: 150px;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid black;
+        border-collapse: collapse;
+        padding: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>HTML Tags Collection</h1>
+      <nav>
+        <a href="#text">Text</a>
+        <a href="#media">Media</a>
+        <a href="#form">Form</a>
+      </nav>
+    </header>
+
+    <section id="text">
+      <h2>Text Tags</h2>
+      <p>
+        This is a <b>bold</b>, <strong>strong</strong>, <i>italic</i>,
+        <em>emphasized</em>, <u>underlined</u>, <mark>highlighted</mark> text.
+      </p>
+
+      <p>H<sub>2</sub>O and 10<sup>2</sup> = 100</p>
+
+      <blockquote>This is a blockquote example</blockquote>
+
+      <code>console.log("Hello World");</code>
+      <pre>
+function test() {
+  return true;
+}
+  </pre
+      >
+    </section>
+
+    <section id="list">
+      <h2>List Tags</h2>
+      <ul>
+        <li>Unordered List</li>
+        <li>Item 2</li>
+      </ul>
+
+      <ol>
+        <li>Ordered List</li>
+        <li>Item 2</li>
+      </ol>
+    </section>
+
+    <section id="media">
+      <h2>Media Tags</h2>
+      <img src="https://via.placeholder.com/150" alt="Sample Image" />
+
+      <audio controls>
+        <source src="sample.mp3" type="audio/mpeg" />
+      </audio>
+
+      <video width="200" controls>
+        <source src="sample.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+    <section id="table">
+      <h2>Table Tags</h2>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+        </tr>
+        <tr>
+          <td>John</td>
+          <td>25</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="form">
+      <h2>Form Tags</h2>
+      <form>
+        <label>Name:</label>
+        <input type="text" /><br /><br />
+
+        <label>Password:</label>
+        <input type="password" /><br /><br />
+
+        <label>Gender:</label>
+        <input type="radio" name="g" /> Male
+        <input type="radio" name="g" /> Female<br /><br />
+
+        <label>Skills:</label>
+        <input type="checkbox" /> HTML <input type="checkbox" /> CSS<br /><br />
+
+        <select>
+          <option>Choose</option>
+          <option>Option 1</option></select
+        ><br /><br />
+
+        <textarea placeholder="Write something"></textarea><br /><br />
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Other Tags</h2>
+      <details>
+        <summary>Click to expand</summary>
+        <p>This is hidden content</p>
+      </details>
+
+      <progress value="70" max="100"></progress><br /><br />
+
+      <meter value="0.6">60%</meter>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 HTML Demo Page</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+
+var - it is function scope
+it can be re declared
+it can be re intialized
+
+let - it is a block scope
+it cannot be re declared
+it can be re intialized
+
+const - it is a block scope 
+it can be re declared
+it can be re intialized
+
+data types 
+Primitive 
+Non-Primitive
+
+Primitive:
+String
+Number
+bigint
+boolean 
+undefined
+null
+symbol
+
+Non-Primitive:
+object
+arrays
+
+Operators
+> Arthmetic Operators
+> Assignment Operators
+>logical Operators
+>camparision Operators
+>binary Operators
+

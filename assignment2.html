@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <title>CSS Absolute</title>
+  </head>
+  <style>
+    .outer::before {
+      position: relative;
+      content: "";
+      opacity: 1;
+      background-color: black;
+      z-index: -1;
+      filter: blur(1.5px);
+    }
+    body {
+      background-image: url("../yes23.jpg");
+    }
+    .inner {
+      position: absolute;
+      top: 170px;
+      left: 100px;
+    }
+    h1 {
+      font-size: 80px;
+    }
+    p {
+      font-size: 30px;
+      width: 500px;
+      line-height: 50px;
+    }
+    button {
+      background-color: orange;
+      color: white;
+      padding: 15px;
+    }
+  </style>
+  <body>
+    <div class="outer">
+      <div class="inner">
+        <h1>RUN WITH STYLE</h1>
+        <p>
+          Explore premium jogging shoes designed for control, speed, and
+          everyday usage
+        </p>
+        <button>SHOP NOW</button>
+      </div>
+    </div>
+  </body>
+</html>

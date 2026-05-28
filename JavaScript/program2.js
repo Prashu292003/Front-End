@@ -1,0 +1,18 @@
+// Finding largest num in the string
+let s = " Hello i am attending class";
+function largestword(sentence) {
+  let arr = sentence.split(" ");
+  let large = "";
+
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i].length > large.length) {
+      large = arr[i];
+    }
+  }
+  return large.length; // return large
+}
+let value = largestword(s);
+console.log(value);
+
+let city = "Bangalore                ";
+console.log("city", city.trim().length);

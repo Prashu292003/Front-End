@@ -1,0 +1,57 @@
+What is an html element ?
+> The Tag which is Starting tag and ending tag is called html element
+
+what is difference btw Relative path and Absolute path ?
+>Relative path is a path where you store local storage  
+>absolute path means where you store in a cloud storage 
+
+use of alt atribute in image tag ?
+>instead of image the alt tag will display when there is no conectivity or internet
+
+what is the difference btw bold tag and strong tag ? 
+>strong tag will consider accesability but bold tag could'nt consider accesability
+
+what is the difference btw italy tag and strong tag ?
+>italy tag will consider accesability but Emphasis tag could'nt consider accesability
+
+what is the difference btw class and id ? 
+>the classes used for many elements  
+> id's are uniqe we can't use for multiple tags 
+
+there are 3 types in CSS 
+>inline styling
+>internal CSS 
+>external CSS 
+
+.para - selector
+color - property
+red - value
+
+Element selector - h1, P
+class selector - .para, .data
+id selector - #data
+
+Universel selector -  *
+
+Group selector - h1,P
+
+font family
+
+what is Javascript
+>Javascript is a high level programming  language 
+>written to make web pages live 
+>or to add ban action o your webpage
+>light weighted  
+
+Javascript vertual machine
+mojilla - spider Monkey
+safari - nitow
+
+html comments
+<!-- --!>
+
+css comments
+/*   */
+
+Javascript comments
+//  /*    */

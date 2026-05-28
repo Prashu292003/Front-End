@@ -1,0 +1,121 @@
+<html>
+  <head></head>
+  <style>
+    form {
+      text-align: center;
+      padding: 100px;
+      margin: auto;
+      margin-left: 500;
+      margin-right: 500;
+    }
+
+    fieldset {
+    }
+    header {
+      background-image: url("prashu.png");
+      height: 100px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: top;
+    }
+  </style>
+
+  <body>
+    <header></header>
+    <details>
+      <summary>select here</summary>
+      <select>
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+      </select>
+      <select>
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+      </select>
+    </details>
+    <br /><br />
+    <input type="date" /> <> <input type="color" /><>
+    <input type="datetime-local" /><> <input type="search" value="search" /> <>
+    <input type="week" /> <> <input type="reset" /> <><input type="time" />
+    <><input type="submit" /><><input
+      type="range"
+      style="color: orangered; background-color: yellow"
+    />
+    <><input type="button" value="button" /><><input
+      type="image"
+      value="image"
+    /><> <input type="file" /><><input type="number" value="number" />
+    <datalist>happy</datalist>
+    <dialog>happy</dialog>
+
+    <section></section>
+    <section></section>
+    <h2>Fieldset</h2>
+    <form action="=/action_page.php">
+      <fieldset>
+        <legend>Login Page:</legend>
+        <label for="fname">First name:</label><br />
+        <input type="text" id="fname" name="fname" value="" /><br />
+        <label for="lname">Last name:</label><br />
+        <input type="text" id="lname" name="lname" value="" /><br />
+        <input type="submit" value="submit" /><br />
+      </fieldset>
+    </form>
+    <h2>Textarea</h2>
+    <textarea name="message" rows="10" cols="30"> the cat was playing</textarea>
+    <a href="https://www.google.com" target="_blank"> blank google</a>
+    <a href="https://www.google.com" target="_self"> self google</a>
+    <a href="https://www.google.com" target="_parent">parrent google</a>
+    <a href="https://www.google.com" target="_top">top google</a><br /><br />
+
+    <iframe src="apple.mp4" title="describtion"></iframe>
+    <br />
+    <p>Image to use:</p>
+    <img id="image" src="yes23.jpg" alt="picture" width="220" height="277" />
+    <p>canvas to fill</p>
+    <canvas
+      id="mycanvas"
+      width="250"
+      height="300"
+      style="border: 1px solid cornsilk"
+    >
+      Hi this is canvas
+    </canvas>
+    <p><button onclick="mycanvas()">try it</button></p>
+    <br />
+    <br />
+    <video width="320" height="240" controls>
+      <source src="apple.mp4" type="video/mp4" />
+      <source src="apple.mp4" type="video/mp4" />
+      <source src="apple.mp4" type="video/mp4" />
+      <source src="apple.mp4" type="video/mp4" />
+    </video>
+    <br />
+    <br />
+    <audio controls>
+      <source src="" type="audio/ogg" />
+      <source src="" type="audio2/ogg" />
+      <source src="" type="audio/ogg" />
+      <source src="" type="audio/ogg" />
+    </audio>
+
+    <img
+      src="https://images.unsplash.com/photo-1574629810360-7efbbe195018"
+      alt="Football"
+      width="300"
+    />
+  </body>
+
+  <script>
+    function mycanvas() {
+      var c = document.getElementById("mycanvas");
+      var ctx = c.getContext("2d");
+      var img = document.getElementById("image");
+      ctx.drawImage(img, 20, 20);
+    }
+  </script>
+</html>

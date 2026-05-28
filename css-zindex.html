@@ -1,0 +1,32 @@
+<html>
+  <head>
+    <title>CSS Z-index</title>
+  </head>
+  <style>
+    .one {
+      height: 400px;
+      width: 400px;
+      text-align: center;
+      background-color: aqua;
+      border: 2px solid black;
+      font-size: 300px;
+      position: relative;
+      top: 200px;
+      z-index: 1;
+    }
+    .two {
+      height: 400px;
+      width: 400px;
+      text-align: center;
+      background-color: rgb(243, 148, 15);
+      border: 2px solid black;
+      font-size: 300px;
+      position: relative;
+      z-index: 2;
+    }
+  </style>
+  <body>
+    <div class="one">1</div>
+    <div class="two">2</div>
+  </body>
+</html>

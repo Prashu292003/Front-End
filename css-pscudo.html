@@ -1,0 +1,59 @@
+<html>
+  <head>
+    <title>CSS PSCUDO</title>
+  </head>
+  <style>
+    .hello {
+      background: yellow;
+      width: 150px;
+      height: 50px;
+      border-radius: 30px;
+      font-size: 30px;
+    }
+    .hello:hover {
+      background-color: greenyellow;
+    }
+    p::first-line {
+      font-size: 30px;
+      color: orange;
+    }
+    p::first-letter {
+      font-size: 40px;
+      font-style: italic;
+    }
+    p::selection {
+      background-color: pink;
+    }
+    /* 1,2n,odd,even,2n+2*/
+    li:nth-child(2n + 2) {
+      background-color: yellowgreen;
+    }
+  </style>
+  <body>
+    <button class="hello">Hello</button>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
+      architecto, ullam maxime veniam laboriosam odit, quasi nobis veritatis
+      cumque ut sunt esse odio, distinctio corporis dignissimos nemo facilis?
+      Exercitationem, at!. Lorem ipsum dolor sit amet consectetur adipisicing
+      elit. Cupiditate architecto, ullam maxime veniam laboriosam odit, quasi
+      nobis veritatis cumque ut sunt esse odio, distinctio corporis dignissimos
+      nemo facilis? Exercitationem, at! . Lorem ipsum dolor sit amet consectetur
+      adipisicing elit. Cupiditate architecto, ullam maxime veniam laboriosam
+      odit, quasi nobis veritatis cumque ut sunt esse odio, distinctio corporis
+      dignissimos nemo facilis? Exercitationem, at!
+    </p>
+    <ul>
+      <li>Dhoni number 7</li>
+      <li>kohli number 18</li>
+      <li>sachin number 10</li>
+      <li>Rohit number 45</li>
+      <li>Gangly number 99</li>
+      <li>Dhoni number 7</li>
+      <li>kohli number 18</li>
+      <li>sachin number 10</li>
+      <li>Rohit number 45</li>
+      <li>Gangly number 99</li>
+    </ul>
+  </body>
+</html>

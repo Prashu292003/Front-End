@@ -1,0 +1,92 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Semantic Layout</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f4f4f4;
+      }
+
+      header {
+        background: #b6ce4c;
+        color: white;
+        text-align: center;
+        padding: 15px;
+      }
+
+      .container {
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      section {
+        flex: 3;
+      }
+
+      article {
+        background: white;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      }
+
+      aside {
+        flex: 1;
+        background: #fff;
+        padding: 15px;
+        border-radius: 8px;
+        height: fit-content;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      }
+
+      footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>My Blog</h1>
+    </header>
+
+    <div class="container">
+      <section>
+        <article>
+          <h2>HTML Basics</h2>
+          <p>HTML is the structure of web pages.</p>
+        </article>
+
+        <article>
+          <h2>CSS Basics</h2>
+          <p>CSS is used to style your website.</p>
+        </article>
+      </section>
+
+      <aside>
+        <h3>About Me</h3>
+        <p>I am learning web development.</p>
+      </aside>
+      <aside>
+        <h3>About Me</h3>
+        <p>I am learning web development.</p>
+      </aside>
+      <aside>
+        <h3>About Me</h3>
+        <p>I am learning web development.</p>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© 2026 My Website</p>
+    </footer>
+  </body>
+</html>
